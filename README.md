@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
   <img src="https://github.com/meharsahilabbas-max.png" width="150" alt="Mehar Sahil Abbas" />
@@ -219,4 +218,3 @@ I'm open to collaboration, freelance opportunities, and innovative projects invo
   **Think. Build. Automate. Innovate.**
 
 </div>
-```
