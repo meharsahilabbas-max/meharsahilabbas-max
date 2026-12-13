@@ -1,42 +1,75 @@
-<!-- Header Banner / Image -->
+<!-- Header Banner & Typing Animation -->
 <div align="center">
-  <img src="https://github.com/meharsahilabbas-max.png" width="180px" style="border-radius: 50%;" alt="Profile Image" />
+  <img src="https://github.com" width="160px" alt="Profile Image" />
   <h1>Hey there, I'm Mehar Sahil Abbas 👋</h1>
-  <p><b>Full Stack Web & AI Agent Developer</b></p>
+  
+  <!-- Dynamic Typing SVG -->
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
 </div>
 
-<!-- Social Badges -->
+<!-- Social & Freelance Badges -->
 <p align="center">
-  <a href="https://github.com/meharsahilabbas-max"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com"><img src="https://shields.io" /></a>
+  <a href="https://linkedin.com"><img src="https://shields.io" /></a>
+  <img src="https://shields.io" />
 </p>
+
+---
+
+<!-- Certifications Section -->
+<div align="center">
+  <h3>🏆 Certified AI Engineer</h3>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</div>
 
 ---
 
 <!-- About Me Section -->
 ## 🧑‍💻 About Me
-- 🔭 **Currently Building:** Full-Stack Web Apps & Agentic AI Workflows
-- ⚡ **Core Tech:** Python, JavaScript, TypeScript, React, Node.js
-- ⚡ **Specialization:** Web Automation, LLM Integration & Custom Chatbots
+- 🔭 **Currently Building:** Autonomous Agentic AI Workflows, MCP Servers & Scalable Full-Stack Web Apps
+- 🤖 **AI & LLM Expertise:** Claude Code, Model Context Protocol (MCP), LLM Evals, Prompt Engineering & Meta AI
+- ⚡ **Core Development:** Python, JavaScript, TypeScript, React, Node.js & Complex API Integrations
+- 💼 **Status:** Open for **Freelance Projects**, AI Consulting & Custom Chatbot Development
 
 ---
 
-<!-- Tech Stack Icons -->
-## 🛠️ Tech Stack & Tools
+<!-- Categorized Tech Stack & Skills -->
+## 🛠️ Tech Stack & Core Skills
+
+### 🤖 Agentic AI & GenAI
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="45" height="45"/>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
 </p>
+
+### 💻 Full-Stack Web & Languages
+<p align="left">
+  <img src="https://githubusercontent.com" alt="python" width="42" height="42"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="javascript" width="42" height="42"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="typescript" width="42" height="42"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="react" width="42" height="42"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="nodejs" width="42" height="42"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="git" width="42" height="42"/>
+</p>
+
+---
+
 <!-- Snake Animation -->
 <div align="center">
   <h2>🐍 Contribution Snake</h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meharsahilabbas-max/meharsahilabbas-max/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meharsahilabbas-max/meharsahilabbas-max/output/github-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/meharsahilabbas-max/meharsahilabbas-max/output/github-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
+    <img alt="github contribution grid snake animation" src="https://githubusercontent.com">
   </picture>
 </div>
